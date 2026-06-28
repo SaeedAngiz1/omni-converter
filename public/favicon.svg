@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none">
+  <defs>
+    <linearGradient id="omni-amber" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fbbf24" />
+      <stop offset="100%" stop-color="#d97706" />
+    </linearGradient>
+    <style>
+      .omni-target { fill: #1c1917; }
+      @media (prefers-color-scheme: dark) { .omni-target { fill: #fafaf9; } }
+    </style>
+  </defs>
+  <!-- Left half-circle: amber origin -->
+  <path d="M10 2C4.477 2 0 6.477 0 12s4.477 10 10 10V2z" fill="url(#omni-amber)" />
+  <!-- Right half-rectangle: structured target -->
+  <path d="M12 2H21C22.657 2 24 3.343 24 5V19C24 20.657 22.657 22 21 22H12V2z" class="omni-target" />
+</svg>

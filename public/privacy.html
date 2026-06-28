@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="apple-touch-icon" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="theme-color" content="#0a0a0a" media="(prefers-color-scheme: dark)" />
+    <meta name="theme-color" content="#fafafa" media="(prefers-color-scheme: light)" />
+    <meta name="color-scheme" content="light dark" />
+    <title>Privacy Policy — Omni Converter</title>
+    <meta name="author" content="Mohammad Saeed Angiz" />
+    <meta
+      name="description"
+      content="Privacy Policy for Omni Converter, the free client-side file format converter by Mohammad Saeed Angiz. Nothing is uploaded, nothing is tracked."
+    />
+    <link rel="canonical" href="https://omniconverter.app/privacy.html" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      :root {
+        color-scheme: light dark;
+        --bg: #fafaf9;
+        --bg-elev: #ffffff;
+        --fg: #1c1917;
+        --fg-muted: #57534e;
+        --fg-faint: #a8a29e;
+        --rule: #e7e5e4;
+        --accent: #d97706;
+        --link: #1c1917;
+      }
+      @media (prefers-color-scheme: dark) {
+        :root {
+          --bg: #0a0a0a;
+          --bg-elev: #171717;
+          --fg: #fafaf9;
+          --fg-muted: #a8a29e;
+          --fg-faint: #57534e;
+          --rule: #262626;
+          --link: #fafaf9;
+        }
+      }
+      * { box-sizing: border-box; }
+      html, body { margin: 0; padding: 0; }
+      body {
+        font-family: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+        font-size: 15px;
+        line-height: 1.65;
+        color: var(--fg);
+        background: var(--bg);
+        min-height: 100vh;
+        -webkit-font-smoothing: antialiased;
+        text-rendering: optimizeLegibility;
+      }
+      .wrap { max-width: 720px; margin: 0 auto; padding: 24px 20px 80px; }
+      @media (min-width: 640px) { .wrap { padding: 40px 32px 96px; } }
+
+      .topbar {
+        display: flex; align-items: center; justify-content: space-between;
+        padding-bottom: 24px; margin-bottom: 32px;
+        border-bottom: 1px solid var(--rule);
+      }
+      .brandmark {
+        display: inline-flex; align-items: center; gap: 10px;
+        font-weight: 600; font-size: 17px; letter-spacing: -0.01em;
+        color: var(--fg); text-decoration: none;
+      }
+      .brandmark .glyph { width: 22px; height: 22px; flex: 0 0 auto; }
+      .brandmark .omni { font-family: 'Fraunces', serif; font-style: italic; font-weight: 600; }
+      .back-link {
+        font-size: 13px; color: var(--fg-muted); text-decoration: none;
+      }
+      .back-link:hover, .back-link:focus-visible { color: var(--fg); text-decoration: underline; }
+      .back-link:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; border-radius: 2px; }
+
+      h1 {
+        font-family: 'Fraunces', serif; font-weight: 600; font-style: italic;
+        font-size: 32px; line-height: 1.15; margin: 0 0 12px; letter-spacing: -0.015em;
+      }
+      .lede { color: var(--fg-muted); font-size: 15px; margin: 0 0 32px; }
+      .updated { font-size: 12px; color: var(--fg-faint); margin: 0 0 32px; letter-spacing: 0.02em; }
+
+      h2 {
+        font-family: 'Fraunces', serif; font-weight: 600;
+        font-size: 19px; line-height: 1.3; margin: 36px 0 12px;
+        letter-spacing: -0.01em;
+      }
+      h3 { font-size: 14px; font-weight: 600; margin: 24px 0 6px; letter-spacing: 0.02em; text-transform: uppercase; color: var(--fg-muted); }
+      p { margin: 0 0 12px; }
+      ul, ol { margin: 0 0 14px; padding-left: 22px; }
+      li { margin-bottom: 6px; }
+      strong { font-weight: 600; }
+      code { font-family: ui-monospace, 'SF Mono', Menlo, Consolas, monospace; font-size: 13px; background: var(--bg-elev); padding: 1px 6px; border-radius: 4px; border: 1px solid var(--rule); }
+      a { color: var(--link); text-decoration: underline; text-decoration-color: var(--fg-faint); text-underline-offset: 3px; }
+      a:hover, a:focus-visible { text-decoration-color: var(--accent); }
+
+      .callout {
+        margin: 24px 0; padding: 18px 20px;
+        background: var(--bg-elev); border: 1px solid var(--rule);
+        border-radius: 12px; font-size: 14px;
+      }
+      .callout strong { color: var(--accent); }
+
+      table { width: 100%; border-collapse: collapse; margin: 8px 0 18px; font-size: 13px; }
+      th, td { text-align: left; padding: 8px 10px; border-bottom: 1px solid var(--rule); vertical-align: top; }
+      th { font-weight: 600; color: var(--fg-muted); font-size: 11px; letter-spacing: 0.04em; text-transform: uppercase; }
+
+      .foot {
+        margin-top: 56px; padding-top: 20px; border-top: 1px solid var(--rule);
+        font-size: 13px; color: var(--fg-muted);
+      }
+      .foot a { color: var(--fg-muted); }
+      .footer-nav { display: flex; gap: 8px; align-items: center; }
+    </style>
+    <script>
+      (function() {
+        try {
+          var t = localStorage.getItem('omni-converter.theme');
+          var dark = t === 'dark' || (t === null && window.matchMedia('(prefers-color-scheme: dark)').matches);
+          if (dark) document.documentElement.classList.add('dark');
+        } catch (e) {}
+      })();
+    </script>
+  </head>
+  <body>
+    <div class="wrap">
+      <div class="topbar">
+        <a class="brandmark" href="/" aria-label="Omni Converter, home">
+          <svg class="glyph" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <defs>
+              <linearGradient id="p-amber" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" stop-color="#fbbf24" />
+                <stop offset="100%" stop-color="#d97706" />
+              </linearGradient>
+              <style>
+                .p-target { fill: #1c1917; }
+                @media (prefers-color-scheme: dark) { .p-target { fill: #fafaf9; } }
+              </style>
+            </defs>
+            <path d="M10 2C4.477 2 0 6.477 0 12s4.477 10 10 10V2z" fill="url(#p-amber)" />
+            <path d="M12 2H21C22.657 2 24 3.343 24 5V19C24 20.657 22.657 22 21 22H12V2z" class="p-target" />
+          </svg>
+          <span><span class="omni">Omni</span> Converter</span>
+        </a>
+        <a class="back-link" href="/">← Back to the app</a>
+      </div>
+
+      <h1>Privacy Policy</h1>
+      <p class="lede">
+        Omni Converter is designed to be a privacy-first utility. The short version is below; the long
+        version follows.
+      </p>
+      <p class="updated">Last updated: <time datetime="2025-01">January 2025</time></p>
+
+      <div class="callout">
+        <strong>The short version.</strong>
+        Your files are processed by your own browser. We do not collect, store, log, or transmit
+        them. We do not run analytics, advertising, or fingerprinting. There is no account. There is
+        no server-side processing. The only piece of information written to your browser's local
+        storage (filenames, sizes, timestamps) is automatically <strong>wiped the moment you close
+        the tab</strong>; if you want it sooner, use the Clear button.
+      </div>
+
+      <h2>1. Who we are</h2>
+      <p>
+        Omni Converter is operated by <strong>Mohammad Saeed Angiz</strong>. For the purposes of
+        data-protection law, Mohammad Saeed Angiz acts as the data controller for any information
+        that touches a server we operate — but, as described below, the service is designed so that
+        almost nothing ever does.
+      </p>
+
+      <h2>2. What we do NOT collect</h2>
+      <p>We do not collect, log, transmit, or have visibility into:</p>
+      <ul>
+        <li>The contents, filenames, or sizes of any file you convert or attempt to convert.</li>
+        <li>The output of any conversion.</li>
+        <li>Your IP address, browser fingerprint, device fingerprint, or any equivalent identifier.</li>
+        <li>Pages you visited before or after using the service.</li>
+        <li>Search terms, referrers, advertising IDs, or third-party tracking data.</li>
+        <li>Account details, because there are no accounts.</li>
+        <li>Payment details, because there are no payments.</li>
+      </ul>
+      <p>
+        Because your files are processed entirely by code running locally in your browser, we are
+        technically incapable of reading them. This is enforced by the architecture, not by a
+        policy promise — the requests we serve are static HTML, CSS, JavaScript, and SVG assets;
+        there is no conversion endpoint that accepts file uploads.
+      </p>
+
+      <h2>3. What your browser may store locally</h2>
+      <p>
+        The service uses <code>window.localStorage</code> for two unrelated reasons:
+      </p>
+      <table>
+        <thead>
+          <tr><th>Key</th><th>What's in it</th><th>Why</th></tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><code>omni-converter.theme</code></td>
+            <td>One of: <code>"light"</code>, <code>"dark"</code>, or absent.</td>
+            <td>Remembers your dark/light mode preference.</td>
+          </tr>
+          <tr>
+            <td><code>omni-converter.history</code></td>
+            <td>
+              At most the last 8 conversion entries. Each entry contains: <em>filename</em>,
+              <em>source size</em>, <em>source format</em>, <em>target format</em>,
+              <em>output size</em>, and a <em>timestamp</em>. The file's contents are <strong>never</strong>
+              included. This key is <strong>automatically deleted</strong> when you close the tab.
+            </td>
+            <td>Lets you see and re-run recent conversions during a single session.</td>
+          </tr>
+        </tbody>
+      </table>
+      <p>
+        Both keys live only in the browser and never leave your device. You can inspect them in your
+        browser's developer tools, edit them, or delete them. The "Clear" button in the app wipes the
+        history key on demand; if you don't click it, history is wiped automatically when the tab
+        closes anyway. Clearing your browser's site data wipes the theme key as well.
+      </p>
+
+      <h2>4. Cookies</h2>
+      <p>
+        The service does not set any cookies and does not require any. We do not use any third-party
+        analytics cookies, advertising cookies, or session cookies. The service has no concept of a
+        "session" because there is no account or backend.
+      </p>
+
+      <h2>5. Third-party services</h2>
+      <p>
+        When you load Omni Converter, your browser also fetches:
+      </p>
+      <ul>
+        <li>
+          <strong>Google Fonts</strong> — Inter and Fraunces are loaded for typography. This means
+          Google's servers receive your browser's IP address and the page's referrer URL as part of
+          the font request. Google may use this information according to its own privacy policy
+          (<a href="https://policies.google.com/privacy" rel="noopener noreferrer">policies.google.com/privacy</a>).
+          If you do not want this, block the request at your browser or network level — the site will
+          continue to work using your system fonts.
+        </li>
+      </ul>
+      <p>
+        That is the only third-party network request the page initiates. There are no other CDNs,
+        embeds, scripts, ads, trackers, pixels, or analytics endpoints.
+      </p>
+
+      <h2>6. Server logs</h2>
+      <p>
+        Because we operate a static asset site (HTML, CSS, JavaScript, and SVG served as files),
+        the only server-side records that exist are the standard access logs produced by any web
+        server or CDN. Those logs typically contain: a hashed IP address, the URL requested, the
+        response status, and the size of the response. They do not contain your files, your
+        conversion results, or any personally identifying information beyond the temporary IP
+        required to deliver the assets.
+      </p>
+      <p>
+        We retain those standard access logs for a short period (typically up to thirty days)
+        for operational reasons — debugging, abuse detection, traffic analysis — and then discard
+        them. They are never sold, never shared, and never linked to any profile of you.
+      </p>
+
+      <h2>7. Children's privacy</h2>
+      <p>
+        The service is intended for general audiences and is safe for users of any age. There is no
+        registration, no personal-data collection, and no behaviourally-targeted content. We do not
+        knowingly direct advertising at children, and we do not collect any information from anyone
+        because the service does not collect any information from anyone.
+      </p>
+
+      <h2>8. International transfers</h2>
+      <p>
+        Because your files and any local history you generate never leave your device, no
+        "international transfer" of personal data occurs as part of using the service. The only
+        cross-border network traffic is the static-asset request to your nearest edge node and,
+        optionally, the Google Fonts request described above.
+      </p>
+
+      <h2>9. Your rights</h2>
+      <p>
+        Depending on your jurisdiction (GDPR, CCPA, LGPD, etc.), you may have rights to access,
+        correct, delete, or export personal data we hold about you. Because of the architecture
+        described in this policy, we hold effectively nothing — but if you want us to action a
+        request anyway, contact us via the address listed on the Omni Converter website and we will
+        respond.
+      </p>
+
+      <h2>10. Changes to this policy</h2>
+      <p>
+        We may update this policy. When we do, we'll change the "Last updated" date at the top of
+        this page. Material changes will be highlighted at the same location for at least thirty
+        days. Because there is no account and no email list, this page is the only place where
+        changes are announced.
+      </p>
+
+      <h2>11. Contact</h2>
+      <p>
+        For any privacy question, data request, or takedown notice, contact
+        <strong>Mohammad Saeed Angiz</strong> via the contact page linked from the Omni Converter
+        website. We aim to respond reasonably promptly.
+      </p>
+
+      <div class="foot">
+        <div class="footer-nav">
+          <a href="/">← Omni Converter</a>
+          <span aria-hidden="true">·</span>
+          <a href="/terms.html">Terms of Service</a>
+        </div>
+        <p style="margin: 12px 0 0;">© <span id="y"></span> Mohammad Saeed Angiz. Omni Converter is a free
+          client-side utility — no account, no upload, no analytics.</p>
+      </div>
+    </div>
+    <script>document.getElementById('y').textContent = new Date().getFullYear();</script>
+  </body>
+</html>

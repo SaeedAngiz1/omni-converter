@@ -1,0 +1,79 @@
+# ─────────────────────────────────────────────────────────────
+#  Omni Converter — .gitignore
+# ─────────────────────────────────────────────────────────────
+
+# Dependencies
+node_modules/
+.pnpm-store/
+.yarn/cache
+.yarn/build-state.yml
+.yarn/install-state.gz
+
+# Build output
+dist/
+dist-ssr/
+*.local
+
+# Vite / Vitest caches
+.vite/
+.cache/
+coverage/
+*.lcov
+.nyc_output/
+
+# ─────────────────────────────────────────────────────────────
+# Environment & secrets — never commit these
+# ─────────────────────────────────────────────────────────────
+.env
+.env.*
+!.env.example
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+*.log
+
+# ─────────────────────────────────────────────────────────────
+# Editor / IDE config — keep rules files, drop personal settings
+# ─────────────────────────────────────────────────────────────
+.vscode/*
+!.vscode/settings.json
+!.vscode/extensions.json
+!.vscode/launch.json
+.idea/
+*.iml
+.fleet/
+.cursor/
+
+# OS junk
+.DS_Store
+.DS_Store?
+._*
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# Windows command-output artefacts (the stray `nul` in this project tree)
+nul
+*.lnk
+
+# macOS archives
+__MACOSX/
+
+# Misc editor swap / temp
+*.swp
+*.swo
+*~
+*.tmp
+*.bak
+*.tgz
+
+# TypeScript build info
+*.tsbuildinfo
+
+# Generated assets that should be re-built on demand
+/public/*.local.svg

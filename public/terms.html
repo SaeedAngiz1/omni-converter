@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="apple-touch-icon" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="theme-color" content="#0a0a0a" media="(prefers-color-scheme: dark)" />
+    <meta name="theme-color" content="#fafafa" media="(prefers-color-scheme: light)" />
+    <meta name="color-scheme" content="light dark" />
+    <title>Terms of Service — Omni Converter</title>
+    <meta name="author" content="Mohammad Saeed Angiz" />
+    <meta
+      name="description"
+      content="Terms of Service for Omni Converter, the free client-side file format converter by Mohammad Saeed Angiz."
+    />
+    <link rel="canonical" href="https://omniconverter.app/terms.html" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      :root {
+        color-scheme: light dark;
+        --bg: #fafaf9;
+        --bg-elev: #ffffff;
+        --fg: #1c1917;
+        --fg-muted: #57534e;
+        --fg-faint: #a8a29e;
+        --rule: #e7e5e4;
+        --accent: #d97706;
+        --link: #1c1917;
+        --link-visited: #57534e;
+      }
+      @media (prefers-color-scheme: dark) {
+        :root {
+          --bg: #0a0a0a;
+          --bg-elev: #171717;
+          --fg: #fafaf9;
+          --fg-muted: #a8a29e;
+          --fg-faint: #57534e;
+          --rule: #262626;
+          --link: #fafaf9;
+          --link-visited: #a8a29e;
+        }
+      }
+      * { box-sizing: border-box; }
+      html, body { margin: 0; padding: 0; }
+      body {
+        font-family: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+        font-size: 15px;
+        line-height: 1.65;
+        color: var(--fg);
+        background: var(--bg);
+        min-height: 100vh;
+        -webkit-font-smoothing: antialiased;
+        text-rendering: optimizeLegibility;
+      }
+      .brand-serif { font-family: 'Fraunces', 'Times New Roman', Georgia, serif; font-style: italic; }
+      .wrap { max-width: 720px; margin: 0 auto; padding: 24px 20px 80px; }
+      @media (min-width: 640px) { .wrap { padding: 40px 32px 96px; } }
+
+      .topbar {
+        display: flex; align-items: center; justify-content: space-between;
+        padding-bottom: 24px; margin-bottom: 32px;
+        border-bottom: 1px solid var(--rule);
+      }
+      .brandmark {
+        display: inline-flex; align-items: center; gap: 10px;
+        font-weight: 600; font-size: 17px; letter-spacing: -0.01em;
+        color: var(--fg); text-decoration: none;
+      }
+      .brandmark .glyph { width: 22px; height: 22px; flex: 0 0 auto; }
+      .brandmark .omni { font-family: 'Fraunces', serif; font-style: italic; font-weight: 600; }
+      .back-link {
+        font-size: 13px; color: var(--fg-muted); text-decoration: none;
+      }
+      .back-link:hover, .back-link:focus-visible { color: var(--fg); text-decoration: underline; }
+      .back-link:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; border-radius: 2px; }
+
+      h1 {
+        font-family: 'Fraunces', serif; font-weight: 600; font-style: italic;
+        font-size: 32px; line-height: 1.15; margin: 0 0 12px; letter-spacing: -0.015em;
+      }
+      .lede { color: var(--fg-muted); font-size: 15px; margin: 0 0 32px; }
+      .updated { font-size: 12px; color: var(--fg-faint); margin: 0 0 32px; letter-spacing: 0.02em; }
+
+      h2 {
+        font-family: 'Fraunces', serif; font-weight: 600;
+        font-size: 19px; line-height: 1.3; margin: 36px 0 12px;
+        letter-spacing: -0.01em;
+      }
+      h3 { font-size: 14px; font-weight: 600; margin: 24px 0 6px; letter-spacing: 0.02em; text-transform: uppercase; color: var(--fg-muted); }
+      p { margin: 0 0 12px; }
+      ul, ol { margin: 0 0 14px; padding-left: 22px; }
+      li { margin-bottom: 6px; }
+      strong { font-weight: 600; }
+      a { color: var(--link); text-decoration: underline; text-decoration-color: var(--fg-faint); text-underline-offset: 3px; }
+      a:hover, a:focus-visible { text-decoration-color: var(--accent); }
+
+      .callout {
+        margin: 24px 0; padding: 16px 18px;
+        background: var(--bg-elev); border: 1px solid var(--rule);
+        border-radius: 12px; font-size: 14px;
+      }
+      .callout strong { color: var(--accent); }
+      .pill {
+        display: inline-flex; align-items: center; gap: 6px;
+        padding: 3px 10px; border-radius: 999px;
+        background: var(--bg-elev); border: 1px solid var(--rule);
+        font-size: 12px; color: var(--fg-muted); letter-spacing: 0.01em;
+        margin-right: 6px;
+      }
+      .pill::before {
+        content: ''; width: 7px; height: 7px; border-radius: 999px; background: #16a34a;
+      }
+
+      .foot {
+        margin-top: 56px; padding-top: 20px; border-top: 1px solid var(--rule);
+        font-size: 13px; color: var(--fg-muted);
+      }
+      .foot a { color: var(--fg-muted); }
+      .footer-nav { display: flex; gap: 8px; align-items: center; }
+    </style>
+    <script>
+      (function() {
+        try {
+          var t = localStorage.getItem('omni-converter.theme');
+          var dark = t === 'dark' || (t === null && window.matchMedia('(prefers-color-scheme: dark)').matches);
+          if (dark) document.documentElement.classList.add('dark');
+        } catch (e) {}
+      })();
+    </script>
+  </head>
+  <body>
+    <div class="wrap">
+      <div class="topbar">
+        <a class="brandmark" href="/" aria-label="Omni Converter, home">
+          <svg class="glyph" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <defs>
+              <linearGradient id="t-amber" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" stop-color="#fbbf24" />
+                <stop offset="100%" stop-color="#d97706" />
+              </linearGradient>
+              <style>
+                .t-target { fill: #1c1917; }
+                @media (prefers-color-scheme: dark) { .t-target { fill: #fafaf9; } }
+              </style>
+            </defs>
+            <path d="M10 2C4.477 2 0 6.477 0 12s4.477 10 10 10V2z" fill="url(#t-amber)" />
+            <path d="M12 2H21C22.657 2 24 3.343 24 5V19C24 20.657 22.657 22 21 22H12V2z" class="t-target" />
+          </svg>
+          <span><span class="omni">Omni</span> Converter</span>
+        </a>
+        <a class="back-link" href="/">← Back to the app</a>
+      </div>
+
+      <h1>Terms of Service</h1>
+      <p class="lede">
+        These terms cover your use of <strong>Omni Converter</strong>, a free client-side file format
+        converter. By using it you agree to these terms. They're written in plain English on purpose —
+        if anything reads as unexpected, please get in touch.
+      </p>
+      <p class="updated">Last updated: <time datetime="2025-01">January 2025</time></p>
+
+      <div class="callout">
+        <strong>The one-sentence version:</strong>
+        Omni Converter is a free, no-account, browser-only utility. Your files stay on your device,
+        we provide no warranty, and you use it at your own risk. That's it.
+      </div>
+
+      <h2>1. Who provides the service</h2>
+      <p>
+        Omni Converter ("the service") is created and maintained by <strong>Mohammad Saeed Angiz</strong>
+        ("we", "us"). The service is operated as a free public good — there is no paid tier, no
+        account, and no commercial relationship between you and us when you use it.
+      </p>
+
+      <h2>2. What the service does</h2>
+      <p>
+        Omni Converter accepts image, document and archive files you provide through your browser and
+        re-encodes them into a different format of your choice. The work happens entirely inside your
+        own browser using open web standards (HTML5 canvas, the File API, JSZip). We do not operate
+        any server-side processing of your files.
+      </p>
+
+      <h2>3. File handling — explicit no-upload guarantee</h2>
+      <p>
+        <span class="pill">No upload</span>
+        Every file you drop, paste or select stays on your device. We do not transmit your files to
+        any server, we do not store them on any backend, and we do not have the technical ability to
+        read them. Conversion runs in your browser's JavaScript memory and the result is delivered
+        back to a download link controlled by your browser.
+      </p>
+      <p>
+        The only auxiliary information that may be written to your browser's local storage is a
+        short history of the last eight conversions — filenames, sizes, formats, and timestamps
+        only; never contents. This history is <strong>automatically wiped the moment you close
+        the tab or browser</strong>; you can also wipe it sooner with the "Clear" button or by
+        clearing your browser's site data. Your light/dark theme preference is the only piece of
+        information that persists across visits.
+      </p>
+
+      <h2>4. Acceptable use</h2>
+      <p>You agree not to use the service to:</p>
+      <ul>
+        <li>Convert content you do not have the legal right to handle.</li>
+        <li>Attempt to reverse-engineer, decompile, or extract source code from the service beyond what is permitted by applicable open-source licenses.</li>
+        <li>Use automated tooling to overload the service, scrape it, or interfere with other users.</li>
+        <li>Violate any applicable law while using the service.</li>
+      </ul>
+      <p>
+        We do not review, moderate, or have visibility into your files. The responsibility for the
+        legality of what you convert rests entirely with you.
+      </p>
+
+      <h2>5. No warranty</h2>
+      <p>
+        The service is provided <strong>"AS IS"</strong> and <strong>"AS AVAILABLE"</strong>, without
+        warranty of any kind, express or implied, including but not limited to warranties of
+        merchantability, fitness for a particular purpose, or non-infringement.
+      </p>
+      <p>
+        We do not warrant that the service will be uninterrupted, error-free, or that the output of
+        any conversion will be exactly identical in fidelity to what you expect for your specific
+        input. Re-encoding can degrade quality, file size, or metadata, particularly for lossy
+        formats such as JPEG.
+      </p>
+      <p>
+        You are responsible for keeping an unmodified copy of any file you give to the service. We
+        have no copy of it and cannot recover it for you.
+      </p>
+
+      <h2>6. Limitation of liability</h2>
+      <p>
+        To the maximum extent permitted by applicable law, in no event shall Mohammad Saeed Angiz
+        be liable for any indirect, incidental, special, consequential or punitive damages, or any
+        loss of data, profits, or business, arising out of or in connection with your use of (or
+        inability to use) the service — even if we have been advised of the possibility of such
+        damages.
+      </p>
+      <p>
+        Where liability cannot be excluded, our aggregate liability for any claim relating to the
+        service shall not exceed one hundred US dollars (US$100) or the equivalent in your local
+        currency.
+      </p>
+
+      <h2>7. Intellectual property</h2>
+      <p>
+        The Omni Converter name, brand mark, design, and source code are owned by Mohammad Saeed
+        Angiz and protected by applicable copyright and trademark law. The service itself is made
+        available to you under an open-source license — see the repository for exact terms.
+      </p>
+      <p>
+        <strong>You keep ownership of every file you give to the service.</strong> We claim no rights
+        over your content. By using the service you grant us no licenses; you only confirm that you
+        have the right to convert the files you provide.
+      </p>
+
+      <h2>8. Third-party services</h2>
+      <p>
+        The service loads fonts (Inter and Fraunces) from Google Fonts purely for visual rendering.
+        Loading these fonts sends your browser's IP address and referrer to Google — this is standard
+        for any font-CDN-hosted web typography. If you prefer not to share that, you can block the
+        request at the browser level; the service will still load, using a system-font fallback.
+      </p>
+
+      <h2>9. Changes to these terms</h2>
+      <p>
+        We may update these terms from time to time. When we do, we'll change the "Last updated"
+        date above. Continued use of the service after a change is taken as acceptance of the new
+        terms. Material changes will be noted here prominently for at least thirty days.
+      </p>
+
+      <h2>10. Termination</h2>
+      <p>
+        You can stop using the service at any time — simply close your browser tab. There is no
+        account to delete because there is no account. We may discontinue or substantially change
+        the service at any time without notice.
+      </p>
+
+      <h2>11. Governing law</h2>
+      <p>
+        These terms are governed by the laws of the jurisdiction in which Mohammad Saeed Angiz
+        resides, without regard to its conflict-of-laws provisions. If any provision of these terms
+        is held unenforceable, the remaining provisions remain in full effect.
+      </p>
+
+      <h2>12. Contact</h2>
+      <p>
+        Questions, concerns, or a takedown request? Reach out to
+        <strong>Mohammad Saeed Angiz</strong> via the contact page linked from the Omni Converter
+        website. We aim to respond within a reasonable time.
+      </p>
+
+      <div class="foot">
+        <div class="footer-nav">
+          <a href="/">← Omni Converter</a>
+          <span aria-hidden="true">·</span>
+          <a href="/privacy.html">Privacy Policy</a>
+        </div>
+        <p style="margin: 12px 0 0;">© <span id="y"></span> Mohammad Saeed Angiz. Omni Converter is a free
+          client-side utility — no account, no upload, no analytics.</p>
+      </div>
+    </div>
+    <script>document.getElementById('y').textContent = new Date().getFullYear();</script>
+  </body>
+</html>
